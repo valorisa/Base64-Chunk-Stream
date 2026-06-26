@@ -287,7 +287,7 @@ command -v git     && echo "git OK"     || echo "git manquant"
 ### 5.2 Cloner le dépôt
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/base64-chunk-stream.git
+git clone https://github.com/valorisa/base64-chunk-stream.git
 cd base64-chunk-stream
 ```
 
