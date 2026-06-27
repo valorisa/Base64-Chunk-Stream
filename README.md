@@ -118,14 +118,8 @@ base64-chunk-stream/
 
 ## Integration with t2-linux-workbench-laboratory
 
-Source the module from your `bootstrap.sh`:
-
-```bash
-export _T2_SOURCE_MODE=1
-source "${REPO_ROOT}/lib/base64-stream.sh"
-unset _T2_SOURCE_MODE
-b64s::install
-```
+See [docs/WSL-INTEGRATION.md](docs/WSL-INTEGRATION.md) for the complete
+step-by-step guide (Windows 11 Enterprise, Ubuntu 25.10 / 26.04).
 
 ## License
 
