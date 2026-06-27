@@ -287,7 +287,7 @@ command -v git     && echo "git OK"     || echo "git manquant"
 ### 5.2 Cloner le dépôt
 
 ```bash
-git clone https://github.com/valorisa/base64-chunk-stream.git
+git clone https://github.com/YOUR_USERNAME/base64-chunk-stream.git
 cd base64-chunk-stream
 ```
 
@@ -496,10 +496,8 @@ de la portabilité universelle.
 
 ### Peut-on l'utiliser sur Windows ?
 
-Oui, via WSL (Windows Subsystem for Linux). Installez Ubuntu depuis le
-Microsoft Store, lancez-le, et suivez les instructions d'installation
-Linux habituelles. La section d'intégration WSL du fichier README principal
-détaille la procédure.
+Oui, via WSL. Voir [docs/WSL-INTEGRATION.md](docs/WSL-INTEGRATION.md)
+pour le guide complet pas à pas (Windows 11 Enterprise, Ubuntu 25.10 / 26.04).
 
 ### Que se passe-t-il si le processus est interrompu en cours d'encodage ?
 
